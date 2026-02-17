@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <style>
+        body{
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0px;
+        }
+        #d1{
+            width:100%;
+            display: flex;
+            position:sticky;
+            top:0;
+            background-color: black;
+            align-items: center;
+        }
+        #logo{
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            width: 15%;
+            box-sizing: border-box;
+            text-align: end;
+        }
+        #ul1{
+            width: 60%;
+            text-align: center;
+        }
+        #ul1 li{
+            color: white;
+            padding: 1em;
+            display: inline-block;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #ul2{
+            width: 25%;
+            box-sizing: border-box;
+        }
+        #ul2 li{
+            font-size: smaller;
+            vertical-align: middle;
+            color:white;
+            display: inline-block;
+            padding: 1em;
+        }
+        #ul2 .menu-icon{
+            display: none;
+        }
+        #text{
+            color: white;
+            font-size: 3em;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+        a{
+            color: darkorange;
+        }
+        #division1{
+            background-color: black;
+        }
+        #div_for_image_and_sidetext{
+            width: 100%;
+            display: flex;
+            gap: 25px;
+        }
+        #introduction_image{
+            width: 56%;
+            padding-left: 95px;
+        }
+        #image1{
+            height: 90%; 
+            width: 100%;
+            border-radius: 2em;
+        }
+        #div_for_text{
+            width: 44%;
+            color: white;
+            padding-left: 40px;
+            padding-top: 50px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .feature{
+            display: flex;
+            gap:1em;
+        }
+        #btn1{
+            color:white;
+            background-color: darkorange;
+            border-radius: 0.5em;
+            width: 194px;
+            height: 47px;
+            font-size: medium;
+        }
+        #div_for_button{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        #text_to_style{
+            padding-right: 140px;
+            color: rgb(172, 179, 186);
+            font-weight: bold;
+            font-size: medium;
+
+        }
+        #division2{
+            height: 800px;
+            width: 800px;
+        }
+        @media screen and (max-width:800px){
+
+        #d1{
+            flex-direction:column;
+            text-align:center;
+        }
+
+        #logo{
+            width:100%;
+            text-align:center;
+        }
+
+        /* hide menu text */
+        #ul1{
+            display:none;
+        }
+        #ul2{
+            width:100%;
+            display:flex;
+            justify-content:center;
+            gap:12px;
+        }
+        #ul2 .menu-icon{
+            display: inline-block;
+        }
+        #text{
+            font-size:2em;
+            padding:0 10px;
+        }
+
+        #div_for_image_and_sidetext{
+            flex-direction:column;
+        }
+
+        #introduction_image{
+            width:100%;
+            padding-left:0;
+        }
+
+        #div_for_text{
+            width:100%;
+            padding:20px;
+        }
+
+        #text_to_style{
+            padding-right:0;
+        }
+
+        #div_for_button{
+            flex-direction:column;
+            align-items:flex-start;
+            align-items: center;
+        }
+
+        #btn1{
+            width:100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="division1">
+        <div id="d1">
+            <h1 id="logo">Creativo</h1>
+                <ul id="ul1">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Portfolio</li>
+                    <li>Team</li>
+                    <li>Contact</li>
+                </ul>
+            <ul id="ul2">
+                <li style="padding-left: 0em;"><i class="bi bi-twitter-x"></i></li>
+                <li style="padding-left: 0em;"><i class="bi bi-facebook"></i></li>
+                <li style="padding-left: 0em;"><i class="bi bi-instagram"></i></li>
+                <li style="padding-left: 0em;"><i class="bi bi-linkedin"></i></li>
+                <li class="menu-icon"><i class="bi bi-list"></i></li>
+            </ul>
+        </div>
+        <div id="d3">
+            <h1 id="text">We Build <a>Creative</a> Solutions for<br> Modern Brands</h1>
+        </div>
+        <div id="div_for_image_and_sidetext">
+            <div id="introduction_image">
+                <img src="template_image1.jpg" alt="lahari" id="image1">
+            </div>
+            <div id="div_for_text">
+                <p id="text_to_style">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat</p>
+                <h4 class="feature">
+                    <i class="bi bi-check2-circle"></i>Brand Strategy & Identity
+                </h4>
+                <h4 class="feature">
+                    <i class="bi bi-check2-circle"></i>Web Design & Development
+                </h4>
+                <h4 class="feature">
+                    <i class="bi bi-check2-circle"></i>Digital Marketing Solutions
+                </h4>
+                <div id="div_for_button">
+                    <button id="btn1">Discover Services</button>
+                    <i class="bi bi-telephone"></i>
+                    <h4>Schedule a call</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="division2">
+    </div>
+</body>
+</html>
